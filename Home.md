@@ -13,3 +13,5 @@ Esta es la premisa detrás de 'GRIS', un nuevo videojuego que nace de la mente d
 **Distribuidor**| Devolver Digital
 **Plataformas**| Nintendo Switch, Microsoft Windows
 
+
+
