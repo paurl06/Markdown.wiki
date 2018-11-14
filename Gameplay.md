@@ -6,3 +6,5 @@ El juego no tendrá peligros ni muerte: el objetivo es que los usuarios puedan d
 
 Habrá puzzles y diferentes retos para superar, con segmentos de plataformas y retos complicados que serán opcionales, pues quieren que el juego se pueda disfrutar por todo tipo de público con independencia de su experiencia con videojuegos.
 
+![](https://github.com/paurl06/Markdown/blob/master/Images/gris-20188149021_5.jpg)
+
