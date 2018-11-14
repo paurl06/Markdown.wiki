@@ -1,1 +1,7 @@
-Welcome to the Markdown wiki!
+![](/ruta/a/la/imagen.jpg)
+
+## GRIS
+
+Gris es una joven perdida en su propio mundo después de haberse enfrentado a una experiencia dolorosa. Nosotros seremos los encargados de acompañarla en su viaje a través del dolor, manifestado por su vestido, dentro de este mundo donde la realidad se desvanece. Según sus creadores, se trata de toda "una experiencia serena y evocadora, libre de peligro, frustración o muerte".
+
+Esta es la premisa detrás de 'GRIS', un nuevo videojuego que nace de la mente de Nomada Studio, con sede en Barcelona, España, y cuyo diseño que evoca a las acuarelas, hace que se perfile como una de las apuestas más atractivas del año.
