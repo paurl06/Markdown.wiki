@@ -1,4 +1,4 @@
-![](/ruta/a/la/imagen.jpg)
+![](https://github.com/paurl06/Markdown/blob/master/Images/1534224068_104662_1534224146_noticia_normal.jpg)
 
 ## GRIS
 
