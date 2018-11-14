@@ -15,5 +15,6 @@ Esta es la premisa detrás de 'GRIS', un nuevo videojuego que nace de la mente d
 **Distribuidor**| Devolver Digital
 **Plataformas**| Nintendo Switch, Microsoft Windows
 
+[About the studio](https://github.com/paurl06/Markdown/wiki/Normada)
 
 
