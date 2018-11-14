@@ -8,8 +8,8 @@ Esta es la premisa detrás de 'GRIS', un nuevo videojuego que nace de la mente d
 
 ##GRIS | ![](https://github.com/paurl06/Markdown/blob/master/Images/feb-28-2017-23-05-22.gif)
 ------------ | -------------
-**Fecha de estreno inicial | diciembre de 2018
-**Desarrollador | Nomada Studio
-**Distribuidor| Devolver Digital
+Fecha de estreno inicial | diciembre de 2018
+**Desarrollador** | Nomada Studio
+Distribuidor| Devolver Digital
 **Plataformas| Nintendo Switch, Microsoft Windows
 
