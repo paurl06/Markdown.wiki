@@ -6,7 +6,7 @@ Gris es una joven perdida en su propio mundo después de haberse enfrentado a un
 
 Esta es la premisa detrás de 'GRIS', un nuevo videojuego que nace de la mente de Nomada Studio, con sede en Barcelona, España, y cuyo diseño que evoca a las acuarelas, hace que se perfile como una de las apuestas más atractivas del año.
 
-
+[Gameplay](https://github.com/paurl06/Markdown/wiki/Gameplay)
 
 **GRIS** | ![](https://github.com/paurl06/Markdown/blob/master/Images/feb-28-2017-23-05-22.gif)
 ------------ | -------------
